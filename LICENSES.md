@@ -1,14 +1,19 @@
 # License notes
 
-No top-level license has been selected for the files written by the
-ReproBoundary team. The repository is publicly readable, but public access
-does not by itself grant permission to copy, modify, or redistribute files
-that do not carry their own license.
-
 A **license** states how other people may copy, change, and redistribute a
-file. The ReproBoundary license will not replace the licenses of source papers,
-datasets, models, source repositories, or original evaluators. Those materials
-keep the terms set by their owners.
+file. Files written by the ReproBoundary team are released under two licenses:
+
+| Material | License | File |
+| --- | --- | --- |
+| Code: `pipeline.py`, `verify_release.py`, and the `.py` / `.sh` helpers and wrappers written for ReproBoundary under `evaluators/tasks/` | MIT License | [`LICENSE`](LICENSE) |
+| Benchmark data and documentation: task inventory, evaluator contracts and indexes, `AGENT_PROMPT.txt`, selected-ID manifests, configuration and binding files, and Markdown documents | Creative Commons Attribution 4.0 International (CC BY 4.0) | [`LICENSE-DATA`](LICENSE-DATA) |
+
+These licenses do not replace the licenses of source papers, datasets, models,
+source repositories, or original evaluators. Those materials keep the terms set
+by their owners, including non-commercial or no-derivatives terms recorded in
+each task's `TARGET_EVALUATION.json`. A selected-ID manifest only lists item
+identifiers; obtaining and using the underlying dataset remains subject to the
+dataset's own terms.
 
 Review every included evaluation helper before reuse. If its license does not
 permit redistribution, use only the public source URL, exact version, command,
