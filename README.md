@@ -4,6 +4,10 @@
 
 **An Agent Capability Boundary Benchmark for Complex Paper-to-Code Reproduction**
 
+Maintained by [AMiner](https://www.aminer.cn) · [AMinerOrg on GitHub](https://github.com/AMinerOrg)
+
+[![AMiner](https://img.shields.io/badge/AMiner-aminer.cn-0969da)](https://www.aminer.cn)
+[![License](https://img.shields.io/badge/license-MIT%20%7C%20CC%20BY%204.0-2ea44f)](LICENSES.md)
 [![Website](https://img.shields.io/badge/website-reproboundary.github.io-12213f)](https://reproboundary.github.io/)
 [![Dataset](https://img.shields.io/badge/Hugging%20Face-423%20execution%20traces-FFD21E)](https://huggingface.co/datasets/SupingSun/ReproBoundary-Execution-Trajectories)
 [![Tasks](https://img.shields.io/badge/tasks-47-197a66)](tasks/TASK_INVENTORY_47.csv)
@@ -45,7 +49,7 @@ A run follows four steps:
 Install Git, Python 3, and an authenticated Codex CLI, then run:
 
 ```bash
-git clone --depth 1 https://github.com/ReproBoundary/ReproBoundary.git && cd ReproBoundary && python3 pipeline.py run 016-2025.emnlp.109 --agent codex
+git clone --depth 1 https://github.com/AMinerOrg/ReproBoundary.git && cd ReproBoundary && python3 pipeline.py run 016-2025.emnlp.109 --agent codex
 ```
 
 The command downloads and verifies the matching paper, checks out the frozen
@@ -112,6 +116,8 @@ The authoritative catalogs are:
 ReproBoundary/
 ├── README.md
 ├── AGENT_PROMPT.txt
+├── LICENSE
+├── LICENSE-DATA
 ├── LICENSES.md
 ├── SHA256SUMS
 ├── pipeline.py
@@ -184,8 +190,8 @@ limits, and confirms that execution logs are not duplicated in GitHub.
 
 ## License
 
-No top-level license has yet been selected for files written by the
-ReproBoundary team. Public access does not itself grant permission to copy,
-modify, or redistribute those files. Papers, datasets, models, source
+Code written by the ReproBoundary team is released under the
+[MIT License](LICENSE). Benchmark data and documentation written by the team
+are released under [CC BY 4.0](LICENSE-DATA). Papers, datasets, models, source
 repositories, and original evaluator programs retain their own licenses. See
-[`LICENSES.md`](LICENSES.md) before reuse.
+[`LICENSES.md`](LICENSES.md) for the exact split before reuse.
