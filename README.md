@@ -9,7 +9,7 @@ Maintained by [AMiner](https://www.aminer.cn) · [AMinerOrg on GitHub](https://g
 [![AMiner](https://img.shields.io/badge/AMiner-aminer.cn-0969da)](https://www.aminer.cn)
 [![License](https://img.shields.io/badge/license-MIT%20%7C%20CC%20BY%204.0-2ea44f)](LICENSES.md)
 [![Website](https://img.shields.io/badge/website-reproboundary.github.io-12213f)](https://reproboundary.github.io/)
-[![Dataset](https://img.shields.io/badge/Hugging%20Face-423%20execution%20traces-FFD21E)](https://huggingface.co/datasets/SupingSun/ReproBoundary-Execution-Trajectories)
+[![Dataset](https://img.shields.io/badge/Hugging%20Face-423%20execution%20traces-FFD21E)](https://huggingface.co/datasets/AMinerOrg/ReproBoundary-Execution-Trajectories)
 [![Tasks](https://img.shields.io/badge/tasks-47-197a66)](tasks/TASK_INVENTORY_47.csv)
 
 [Quick start](#quick-start) ·
@@ -35,7 +35,7 @@ target metric, and evaluator before the agent starts.
 | Paper-reproduction tasks | 47 | [`tasks/`](tasks/) |
 | Model–agent configurations | 9 | [Paper results](https://reproboundary.github.io/#leaderboard) |
 | Frozen evaluators | 47 | [`evaluators/`](evaluators/) |
-| Compressed execution traces | 423 | [Hugging Face](https://huggingface.co/datasets/SupingSun/ReproBoundary-Execution-Trajectories) |
+| Compressed execution traces | 423 | [Hugging Face](https://huggingface.co/datasets/AMinerOrg/ReproBoundary-Execution-Trajectories) |
 
 A run follows four steps:
 
@@ -108,7 +108,7 @@ The authoritative catalogs are:
   experiment, target metric, dataset, source repository, and frozen commit.
 - [`EVALUATOR_INDEX.csv`](evaluators/EVALUATOR_INDEX.csv): evaluator command,
   source, version, contract hash, and helper files.
-- [`TRAJECTORY_INDEX.csv`](https://huggingface.co/datasets/SupingSun/ReproBoundary-Execution-Trajectories/blob/main/trajectories/TRAJECTORY_INDEX.csv): one record for each released execution trace.
+- [`TRAJECTORY_INDEX.csv`](https://huggingface.co/datasets/AMinerOrg/ReproBoundary-Execution-Trajectories/blob/main/trajectories/TRAJECTORY_INDEX.csv): one record for each released execution trace.
 
 ### Repository structure
 
