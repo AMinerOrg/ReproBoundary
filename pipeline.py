@@ -38,11 +38,11 @@ EVALUATORS_CSV = ROOT / "evaluators" / "EVALUATOR_INDEX.csv"
 TASK_EVALUATORS = ROOT / "evaluators" / "tasks"
 PROMPT_TEMPLATE = ROOT / "AGENT_PROMPT.txt"
 PAPER_INDEX_URL = (
-    "https://huggingface.co/datasets/SupingSun/"
+    "https://huggingface.co/datasets/AMinerOrg/"
     "ReproBoundary-Execution-Trajectories/resolve/main/PAPER_INDEX.csv"
 )
 PAPER_DATASET_BASE = (
-    "https://huggingface.co/datasets/SupingSun/"
+    "https://huggingface.co/datasets/AMinerOrg/"
     "ReproBoundary-Execution-Trajectories/resolve/main/"
 )
 MAX_PAPER_INDEX_BYTES = 1024 * 1024
